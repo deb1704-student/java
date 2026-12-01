@@ -145,8 +145,8 @@ A clean, multi-class CLI game with input validation and session statistics:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/deb1704-student/Java.git
-cd Java
+git clone https://github.com/deb1704-student/java.git
+cd java
 ```
 
 ### Running Programs
