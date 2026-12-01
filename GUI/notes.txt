@@ -1,0 +1,14 @@
+Abstract Window Toolkit
+
+Frame is a container of other components
+
+Event Handling
+Components --> Buttons  1. Properties 2. Methods 3. Event
+For Handling Events we have Listeners
+
+Swing : 
+It is Independent
+It is Light Weight
+Many Components
+Pluggable Look and Feel
+Support MVC
