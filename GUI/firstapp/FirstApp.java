@@ -1,7 +1,7 @@
 package GUI.firstapp;
 
 import java.awt.*;
-class MyFrame extends Frame{
+/*class MyFrame extends Frame{
     Label l;
     TextField tf;
     Button b;
@@ -16,12 +16,13 @@ class MyFrame extends Frame{
         add(tf);
         add(b);
     }
-}
+}*/
 
-public class FirstApp {
+/*public class FirstApp {
 
     public static void main(String args[]){
-        /*Frame f=new Frame("My first app");
+        //
+        Frame f=new Frame("My first app");
         f.setLayout(new FlowLayout());
 
         Button b=new Button("Click me");
@@ -31,10 +32,34 @@ public class FirstApp {
         f.add(t);
         f.add(b);
         f.setSize(400,400);
-        f.setVisible(true);*/
+        f.setVisible(true);
+        //
 
         MyFrame f=new MyFrame();
         f.setSize(400,400);
+        f.setVisible(true);
+    }
+}*/
+
+public class FirstApp extends Frame {
+    Label l;
+    TextField tf;
+    Button b;
+
+    public FirstApp() {
+        super("My first app");
+        setLayout(new FlowLayout());
+        l = new Label("Name:");
+        tf = new TextField(20);
+        b = new Button("Click me");
+        add(l);
+        add(tf);
+        add(b);
+    }
+
+    public static void main(String[] args) {
+        FirstApp f = new FirstApp();
+        f.setSize(400, 400);
         f.setVisible(true);
     }
 }

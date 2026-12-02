@@ -28,8 +28,9 @@ A structured, hands-on **Java learning and problem-solving repository** — prog
 Java-Mastery/
 ├── Java/                          # Core language fundamentals, OOP & Java 8+ features
 │   ├── Functions & Methods/       # Modular functions, binary/decimal conversion, recursion
-│   ├── Generics/                  # Generic classes & type-safe containers
+│   ├── Generics/                  # Generic classes, stacks & type-safe containers
 │   ├── Lambda Expressions/        # Functional interfaces & lambda examples
+│   ├── MultiThreading/            # Thread & Runnable concurrency examples
 │   ├── Oops/                      # Encapsulation, inheritance, polymorphism, abstraction
 │   └── *.java / notes.txt         # Basics, datatypes, operators, loops, bitwise ops
 │
@@ -60,8 +61,11 @@ Java-Mastery/
 │   └── src/main/java/com/salon/Main.java
 │
 ├── Practice/                      # Standalone OOP & problem-solving drills
+│   ├── Admission.java
 │   ├── BookDemo.java
-│   └── Sheets.java
+│   ├── ListDemo.java
+│   ├── Sheets.java
+│   └── SimpleStack.java
 │
 ├── .gitignore                     # Ignores compiled *.class files, target/, IDE & OS files
 └── README.md
@@ -80,8 +84,9 @@ Covers foundational syntax through object-oriented design and modern Java featur
 | **Language Basics** | [`Java/`](./Java) | `JavaBasics.java`, `Datatypes.java`, `Size.java`, `Operators.java`, `Conditions.java`, `Loops.java`, `BitWise.java` |
 | **Functions & Recursion** | [`Java/Functions & Methods/`](./Java/Functions%20%26%20Methods) | Method parameters & return values (`Fun1.java`, `Fun2.java`), Binary-to-Decimal (`BinDec.java`), Recursion (`Rec1.java`) |
 | **Object-Oriented Programming** | [`Java/Oops/`](./Java/Oops) | Classes & objects, constructors, inheritance, polymorphism, abstraction, interfaces (`OOPS1.java`–`OOPS4.java`) |
-| **Generics** | [`Java/Generics/`](./Java/Generics) | Generic type parameters and reusable containers (`GenericDemo.java`) |
+| **Generics** | [`Java/Generics/`](./Java/Generics) | Generic type parameters, custom generic stack & exceptions (`GenericDemo.java`, `SImpleStack.java`) |
 | **Lambda Expressions** | [`Java/Lambda Expressions/`](./Java/Lambda%20Expressions) | `@FunctionalInterface`, lambda syntax, variable capture (`MyLambda1.java`) |
+| **Multithreading** | [`Java/MultiThreading/`](./Java/MultiThreading) | `Runnable` & `Thread` concurrency, thread lifecycle & parallel array/factorial tasks (`Test.java`, `TestRunnable.java`) |
 
 ---
 
@@ -91,7 +96,7 @@ Problem-solving implementations organized by algorithmic pattern:
 
 | Module | Directory | Highlights |
 | :--- | :--- | :--- |
-| **Arrays, ArrayLists & Strings** | [`DSA/Arrays/`](./DSA/Arrays) | Subarray max sum (`Arr_3.java`), Trapping Rainwater (`Arr_4.java`), Best Time to Buy & Sell Stock (`Arr_5.java`), Container With Most Water (`AL2.java`), Pair Sum (`PairSum1.java`, `PairSum2.java`), Spiral Matrix (`SpiralMatrices.java`), Strings (`Strings1.java`) |
+| **Arrays, ArrayLists & Strings** | [`DSA/Arrays/`](./DSA/Arrays) | Subarray max sum (`Arr_3.java`), Trapping Rainwater (`Arr_4.java`), Best Time to Buy & Sell Stock (`Arr_5.java`), Container With Most Water (`AL2.java`), Pair Sum (`PairSum1.java`, `PairSum2.java`), `ArrayList` iterator/binary search (`ListDemo.java`), Spiral Matrix (`SpiralMatrices.java`), Strings (`Strings1.java`) |
 | **Backtracking** | [`DSA/BackTracking/`](./DSA/BackTracking) | Array backtracking foundations (`BT1.java`) |
 | **Divide & Conquer** | [`DSA/Divide & Conquer/`](./DSA/Divide%20%26%20Conquer) | `MergeSort.java`, `QuickSort.java`, Search in Rotated Sorted Array (`SortRotate.java`) |
 | **Greedy Algorithms** | [`DSA/Greedy/`](./DSA/Greedy) | `ActivitySelection.java`, `FractionalKnapSack.java`, `IndianCoins.java`, `JobSequencing.java`, `MaxLenChainOfPairs.java`, `MinimumSumABsDiff.java` |
@@ -118,7 +123,7 @@ A clean, multi-class CLI game with input validation and session statistics:
 
 ### 4. Desktop GUI & JavaFX (`GUI/` & `JavaFX-Test/`)
 
-- **[`GUI/`](./GUI):** Hands-on AWT (`Frame`, `FlowLayout`, `ActionListener`) and Swing (`JFrame`, `JButton`, `JTextField`) mini apps (`SimpleGui.java`, `ButtonDemo.java`, `buttondemo/ButtonDemo.java`, `firstapp/FirstApp.java`).
+- **[`GUI/`](./GUI):** Hands-on AWT (`Frame`, `FlowLayout`, `ActionListener`) and Swing (`JFrame`, `JButton`, `JTextField`) mini apps (`SimpleGui.java`, `ButtonDemo.java`, `AdmissionCount.java`, `buttondemo/ButtonDemo.java`, `firstapp/FirstApp.java`).
 - **[`JavaFX-Test/`](./JavaFX-Test):** Maven-configured **Java 21 + JavaFX 21.0.8** starter window (`com.salon.Main`) using `javafx-controls`, `javafx-fxml`, and `javafx-maven-plugin`.
 
 ---
@@ -127,6 +132,7 @@ A clean, multi-class CLI game with input validation and session statistics:
 
 - [`Sheets.java`](./Practice/Sheets.java) — Demonstrates runtime polymorphism and `Comparator` sorting across `Circle`, `Rectangle`, and `Triangle` objects by computed area.
 - [`BookDemo.java`](./Practice/BookDemo.java) — Package and class exercise (`bookpack`).
+- [`Admission.java`](./Practice/Admission.java), [`ListDemo.java`](./Practice/ListDemo.java), [`SimpleStack.java`](./Practice/SimpleStack.java) — Additional OOP, collections, and generic stack practice drills.
 
 ---
 
@@ -212,7 +218,7 @@ mvn javafx:run
 
 - [x] Java Basics, Operators, Loops, Bitwise Operations & Functions
 - [x] Object-Oriented Programming (Encapsulation, Inheritance, Polymorphism, Abstraction)
-- [x] Generics & Lambda Expressions
+- [x] Generics, Lambda Expressions & Multithreading
 - [x] Arrays, ArrayLists, Strings & 2D Matrices
 - [x] Divide & Conquer, Backtracking, Greedy & Hashing
 - [x] Linked Lists, Stacks & Queues
